@@ -5,14 +5,14 @@
 **No-Root Android APK Modding App (~2 MB) & Termux CLI — Frida Gadget Injector, Native ELF/DEX Patcher, APK Inspector, ZipAlign & v1/v2/v3 APK Signer**
 
 <p>
-  <a href="https://github.com/VarshaWanjari0/Auto-Android-App-Modding-Tool/stargazers">
-    <img src="https://img.shields.io/github/stars/VarshaWanjari0/Auto-Android-App-Modding-Tool?style=for-the-badge&logo=github&label=Stars&color=F59E0B&labelColor=111827" alt="GitHub Stars" />
+  <a href="https://github.com/PowerAnyPotato/Auto-Android-App-Modding-Tool/stargazers">
+    <img src="https://img.shields.io/github/stars/PowerAnyPotato/Auto-Android-App-Modding-Tool?style=for-the-badge&logo=github&label=Stars&color=F59E0B&labelColor=111827" alt="GitHub Stars" />
   </a>
-  <a href="https://github.com/VarshaWanjari0/Auto-Android-App-Modding-Tool/releases/latest">
-    <img src="https://img.shields.io/github/v/release/VarshaWanjari0/Auto-Android-App-Modding-Tool?style=for-the-badge&logo=android&logoColor=white&label=Android%20App&color=2563EB&labelColor=111827" alt="Latest Android Release" />
+  <a href="https://github.com/PowerAnyPotato/Auto-Android-App-Modding-Tool/releases/latest">
+    <img src="https://img.shields.io/github/v/release/PowerAnyPotato/Auto-Android-App-Modding-Tool?style=for-the-badge&logo=android&logoColor=white&label=Android%20App&color=2563EB&labelColor=111827" alt="Latest Android Release" />
   </a>
-  <a href="https://github.com/VarshaWanjari0/Auto-Android-App-Modding-Tool/releases">
-    <img src="https://img.shields.io/github/downloads/VarshaWanjari0/Auto-Android-App-Modding-Tool/total?style=for-the-badge&logo=githubsponsors&logoColor=white&label=APK%20Downloads&color=10B981&labelColor=111827" alt="Native App Downloads" />
+  <a href="https://github.com/PowerAnyPotato/Auto-Android-App-Modding-Tool/releases">
+    <img src="https://img.shields.io/github/downloads/PowerAnyPotato/Auto-Android-App-Modding-Tool/total?style=for-the-badge&logo=githubsponsors&logoColor=white&label=APK%20Downloads&color=10B981&labelColor=111827" alt="Native App Downloads" />
   </a>
   <a href="https://pepy.tech/projects/uamt">
     <img src="https://img.shields.io/pepy/dt/uamt?style=for-the-badge&logo=pypi&logoColor=white&label=PyPI%20Downloads&color=06B6D4&labelColor=111827" alt="PyPI Downloads" />
@@ -24,7 +24,7 @@
   <img src="https://img.shields.io/badge/APK%20Size-~2%20MB-7C3AED?style=flat-square" alt="2MB APK" />
   <img src="https://img.shields.io/badge/Frida-Gadget%20%7C%20Listen%20%7C%20Script-EF4444?style=flat-square" alt="Frida Support" />
   <img src="https://img.shields.io/badge/Signing-v1%20%2F%20v2%20%2F%20v3%20apksig-0EA5E9?style=flat-square" alt="APK Signing" />
-  <img src="https://img.shields.io/github/last-commit/VarshaWanjari0/Auto-Android-App-Modding-Tool?style=flat-square&color=F97316" alt="Last Commit" />
+  <img src="https://img.shields.io/github/last-commit/PowerAnyPotato/Auto-Android-App-Modding-Tool?style=flat-square&color=F97316" alt="Last Commit" />
 </p>
 
 ### 🚀 Native Android App Released (~2 MB) — Lightweight On-Device GUI!
@@ -32,10 +32,10 @@
 Inspect APKs, inject **Frida Gadget** or custom `.so` libraries (Native ELF64/32 + DEX fallback), toggle manifest debug flags, **ZipAlign** (16KB/4B), and **sign APKs (v1/v2/v3)** directly on Android 9+ with **no root** and **no Termux setup**.
 
 <p>
-  <a href="https://github.com/VarshaWanjari0/Auto-Android-App-Modding-Tool/releases/latest/download/UAMT-latest.apk">
+  <a href="https://github.com/PowerAnyPotato/Auto-Android-App-Modding-Tool/releases/latest/download/UAMT-latest.apk">
     <img src="https://img.shields.io/badge/Download%20Latest%20APK-~2%20MB%20%E2%80%A2%20Android%209%2B-16A34A?style=for-the-badge&logo=android&logoColor=white" alt="Download Latest UAMT APK" />
   </a>
-  <a href="https://github.com/VarshaWanjari0/Auto-Android-App-Modding-Tool/releases/latest">
+  <a href="https://github.com/PowerAnyPotato/Auto-Android-App-Modding-Tool/releases/latest">
     <img src="https://img.shields.io/badge/Release%20Notes-All%20Assets-1E293B?style=for-the-badge&logo=github&logoColor=white" alt="Release Notes" />
   </a>
   <a href="uamt-v2/">
